@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/rnair/Desktop/Vercel/pages/index.tsx"],"sourcesContent":["<h1 className=\"title\">\r\n  Mood Room\r\n  <span className=\"title-sub\">— Retro Edition</span>\r\n</h1>\r\n"],"names":[],"mappings":";AAAA,QAAC;IAAG,WAAU;;QAAQ;sBAEpB,QAAC;YAAK,WAAU;sBAAY"}}]
+}

@@ -1,0 +1,1 @@
+export type Mood = "chill" | "melancholy" | "party" | "love";

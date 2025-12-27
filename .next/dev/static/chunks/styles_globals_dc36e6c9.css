@@ -1,0 +1,289 @@
+/* [project]/styles/globals.css [client] (css) */
+html, body {
+  background: #000;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+.background {
+  z-index: 0;
+  background: url("/images/bg-red-castle.png") center / cover no-repeat, url("/images/grain.jpg");
+  position: fixed;
+  inset: 0;
+}
+
+.ui-layer {
+  z-index: 5;
+  color: #f6e4d7;
+  position: fixed;
+  top: 24px;
+  left: 24px;
+}
+
+.retro-title {
+  color: #ffe5d4;
+  text-shadow: 0 0 8px #ff785a66, 4px 4px #3b0000;
+  font-family: "Press Start 2P", monospace;
+  font-size: 28px;
+}
+
+.mood-selector {
+  gap: 12px;
+  margin-top: 12px;
+  display: flex;
+}
+
+.mood-btn {
+  color: #eee;
+  cursor: pointer;
+  text-transform: uppercase;
+  background: #0000008c;
+  border: 2px solid #fff6;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  transition: all .2s;
+}
+
+.mood-btn:hover {
+  border-color: #fff;
+  transform: translateY(-2px);
+}
+
+.mood-btn.active {
+  background: #000000d9;
+  box-shadow: 0 0 14px;
+}
+
+.emoji-layer {
+  z-index: 2;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+}
+
+.music-icon {
+  pointer-events: none;
+  width: 42px;
+  transform: translate(calc(var(--bass, 0) * 10px), calc(var(--bass, 0) * -10px)) rotate(calc(var(--bass, 0) * 14deg)) scale(calc(1 + (var(--bass, 0) * .12)));
+  filter: drop-shadow(0 0 calc(8px + var(--bass, 0) * 22px) currentColor);
+  transition: transform 80ms linear;
+  position: absolute;
+}
+
+.glow-chill {
+  filter: drop-shadow(0 0 8px #7dd3fc);
+}
+
+.glow-melancholy {
+  filter: drop-shadow(0 0 8px #a5b4fc);
+}
+
+.glow-party {
+  filter: drop-shadow(0 0 12px #f472b6);
+}
+
+.glow-love {
+  filter: drop-shadow(0 0 12px #fb7185);
+}
+
+.vergil-layer {
+  z-index: 6;
+  pointer-events: none;
+  position: fixed;
+  bottom: max(4vh, 40px);
+  right: max(4vw, 40px);
+}
+
+.vergil {
+  height: 70vh;
+  max-height: 720px;
+  image-rendering: pixelated;
+  transform-origin: bottom;
+}
+
+.idle-breathe {
+  animation: 3s ease-in-out infinite breathe;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: translateY(0)scale(1);
+  }
+
+  50% {
+    transform: translateY(-6px)scale(1.02);
+  }
+}
+
+.music-player {
+  z-index: 10;
+  isolation: isolate;
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  backdrop-filter: blur(12px) saturate(150%);
+  background: radial-gradient(circle at top, #781414e6, #000000f2);
+  border: 3px solid #fff3;
+  border-radius: 20px;
+  width: 360px;
+  padding: 28px;
+  position: fixed;
+  top: 50%;
+  left: 32px;
+  transform: translateY(-50%);
+  box-shadow: 0 0 60px #000000e6, inset 0 0 30px #ffffff0f;
+}
+
+.player-title {
+  text-align: center;
+  opacity: .9;
+  margin-bottom: 18px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+}
+
+.player-controls {
+  justify-content: space-between;
+  margin-bottom: 18px;
+  display: flex;
+}
+
+.player-controls button {
+  color: #ffe5d4;
+  cursor: pointer;
+  background: linear-gradient(#141414e6, #000000e6);
+  border: 2px solid #ffffff40;
+  border-radius: 12px;
+  width: 78px;
+  height: 56px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 18px;
+  transition: all .15s;
+}
+
+.player-controls button:hover {
+  transform: translateY(-3px)scale(1.03);
+  box-shadow: 0 0 20px;
+}
+
+.player-controls .play {
+  width: 104px;
+  font-size: 22px;
+}
+
+.volume-row {
+  align-items: center;
+  gap: 14px;
+  display: flex;
+}
+
+.volume-icon {
+  font-size: 20px;
+}
+
+.music-player input[type="range"] {
+  accent-color: currentColor;
+  width: 100%;
+}
+
+.music-chill {
+  color: #7dd3fc;
+}
+
+.music-melancholy {
+  color: #a5b4fc;
+}
+
+.music-party {
+  color: #f472b6;
+}
+
+.music-love {
+  color: #fb7185;
+}
+
+.music-player:after {
+  content: "";
+  opacity: .22;
+  filter: blur(36px);
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(circle, currentColor 0%, #0000 70%);
+  animation: 4s ease-in-out infinite ambientPulse;
+  position: absolute;
+  inset: -24px;
+}
+
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: .18;
+  }
+
+  50% {
+    opacity: .35;
+  }
+}
+
+:root {
+  --bass: 0;
+}
+
+.background {
+  transform: scale(calc(1 + var(--bass) * .015));
+  transition: transform .1s linear;
+}
+
+.music-player:after {
+  opacity: calc(.15 + var(--bass) * .6);
+}
+
+.vergil {
+  transform: translateY(calc(var(--bass) * -8px)) scale(calc(1 + var(--bass) * .03));
+}
+
+.vergil-caption {
+  text-align: center;
+  letter-spacing: 1px;
+  color: #ffe6d2b3;
+  text-shadow: 0 0 6px #ff785a59, 2px 2px #0009;
+  pointer-events: none;
+  margin-top: 8px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 10px;
+}
+
+.watermark {
+  z-index: 4;
+  letter-spacing: 1px;
+  color: #ffffff40;
+  text-shadow: 1px 1px #0009;
+  pointer-events: none;
+  font-family: "Press Start 2P", monospace;
+  font-size: 9px;
+  position: fixed;
+  bottom: 14px;
+  right: 16px;
+}
+
+.room-status {
+  text-align: center;
+  z-index: 3;
+  pointer-events: none;
+  letter-spacing: 2px;
+  color: #fff0e659;
+  text-shadow: 0 0 10px #ff785a40, 2px 2px #0009;
+  flex-direction: column;
+  gap: 10px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  display: flex;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/*# sourceMappingURL=styles_globals_dc36e6c9.css.map*/

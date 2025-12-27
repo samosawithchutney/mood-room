@@ -1,0 +1,359 @@
+[00:00:00.752] Server  LOG      ✓ Ready in 484ms
+[00:00:03.645] Server  WARN     ⚠ Cross origin request detected from 192.168.0.104 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:02:11.723] Server  LOG      ✓ Compiled in 21ms
+[00:03:52.473] Server  LOG      ✓ Compiled in 15ms
+[00:05:27.472] Server  LOG      ✓ Compiled in 12ms
+[00:05:39.358] Server  LOG      ✓ Compiled in 12ms
+[00:07:30.380] Server  LOG      ✓ Compiled in 19ms
+[00:08:24.577] Server  LOG      ✓ Compiled in 12ms
+[00:09:31.621] Server  LOG      ✓ Compiled in 31ms
+[00:09:31.941] Browser ERROR   ./styles/globals.css:10:10
+Parsing CSS source code failed
+   8 |
+   9 | /* BACKGROUND */
+> 10 | opacity: 0.95;
+     |          ^
+  11 |
+  12 |
+  13 |
+
+Invalid token in pseudo element: WhiteSpace(" ")
+
+Import trace:
+  Browser:
+    ./styles/globals.css
+    ./pages/_app.tsx
+[00:09:31.949] Browser ERROR   ./styles/globals.css:10:10
+Parsing CSS source code failed
+   8 |
+   9 | /* BACKGROUND */
+> 10 | opacity: 0.95;
+     |          ^
+  11 |
+  12 |
+  13 |
+
+Invalid token in pseudo element: WhiteSpace(" ")
+
+Import trace:
+  Browser:
+    ./styles/globals.css
+    ./pages/_app.tsx
+[00:09:39.705] Server  LOG      ✓ Compiled in 12ms
+[00:09:48.836] Server  LOG      ✓ Compiled in 6ms
+[00:10:06.379] Server  LOG      ✓ Compiled in 13ms
+[00:12:27.467] Server  LOG      ✓ Compiled in 8ms
+[00:12:55.715] Server  LOG      ✓ Compiled in 13ms
+[00:14:20.267] Server  LOG      ✓ Compiled in 7ms
+[00:15:23.731] Server  LOG      ✓ Compiled in 6ms
+[00:15:46.808] Server  LOG      ✓ Compiled in 12ms
+[00:15:49.014] Server  LOG      ✓ Compiled in 15ms
+[00:15:53.558] Server  LOG      ✓ Compiled in 10ms
+[00:15:54.684] Server  LOG      ✓ Compiled in 4ms
+[00:15:56.694] Server  LOG      ✓ Compiled in 10ms
+[00:16:01.240] Server  LOG      ✓ Compiled in 26ms
+[00:16:31.988] Server  LOG      ✓ Compiled in 18ms
+[00:19:01.780] Server  LOG      ✓ Compiled in 6ms
+[00:21:07.660] Server  LOG      ✓ Compiled in 9ms
+[00:24:45.552] Server  LOG      ✓ Compiled in 19ms
+[00:24:47.080] Server  LOG      ✓ Compiled in 4ms
+[00:24:53.484] Server  LOG      ✓ Compiled in 6ms
+[00:25:07.212] Server  LOG      ✓ Compiled in 22ms
+[00:26:30.919] Server  LOG      ✓ Compiled in 17ms
+[00:26:31.944] Browser LOG     Refreshing page data due to server-side change
+[00:26:31.944] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:26:32.941] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:26:42.943] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:26:44.939] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:26:46.936] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:26:50.945] Browser ERROR   ./pages/index.tsx:32:3
+Parsing ecmascript source code failed
+  30 |
+  31 | export default function Home() {
+> 32 |   const [mood, setMood] = useState<Mood>("chill");
+     |   ^^^^^
+  33 |
+  34 |   return (
+  35 |     <>
+
+Expected '</', got 'const'
+[00:27:06.660] Server  LOG      ✓ Compiled in 10ms
+[00:27:06.946] Browser LOG     Refreshing page data due to server-side change
+[00:28:24.668] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./pages/index.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:28:24.669] Browser LOG     Refreshing page data due to server-side change
+[00:28:24.679] Server  LOG      ✓ Compiled in 29ms
+[00:28:24.759] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\compiled\next-server\pages-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.768] Server  ERROR   C:\Users\rnair\Desktop\Vercel\.next\dev\server\chunks\ssr\node_modules_next_dist_3037facf._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.775] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.777] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.779] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.779] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.780] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.781] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.783] Server  ERROR    ⨯ Error: The default export is not a React Component in page: "/"
+[00:28:24.785] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\compiled\next-server\pages-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.786] Server  ERROR   C:\Users\rnair\Desktop\Vercel\.next\dev\server\chunks\ssr\node_modules_next_dist_3037facf._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.786] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.787] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.787] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.788] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.788] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.788] Server  ERROR   C:\Users\rnair\Desktop\Vercel\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:28:24.790] Server  ERROR    ⨯ Error: The default export is not a React Component in page: "/"
+[00:28:25.233] Browser ERROR   uncaughtError: Error: The default export is not a React Component in page: "/"
+[00:28:34.553] Server  LOG      ✓ Compiled in 11ms
+[00:28:46.304] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./pages/_app.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:28:46.321] Server  LOG      ✓ Compiled in 47ms
+[00:28:46.389] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[00:28:57.196] Server  LOG      ✓ Compiled in 22ms
+[00:29:00.009] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  <Root callbacks={[...]}>
+    <Head>
+    <AppContainer>
+      <Container fn={function fn}>
+        <PagesDevOverlayBridge>
+          <PagesDevOverlayErrorBoundary>
+            <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+              <App pageProps={{}} Component={function Home} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+                <Head>
+                <Home>
+                  <div
+                    className="background"
+-                   bis_skin_checked="1"
+                  >
+                  <div
+                    className="ui-layer"
+-                   bis_skin_checked="1"
+                  >
+                    <h1>
+                    <MoodSelector selected="chill" setSelected={function bound dispatchSetState}>
+                      <div
+                        style={{display:"flex",gap:"8px"}}
+-                       bis_skin_checked="1"
+                      >
+                  <EmojiField mood="chill">
+                    <div
+                      ref={{current:null}}
+                      className="emoji-layer"
+-                     bis_skin_checked="1"
+                    >
+                  <div
+                    className="vergil-layer"
+-                   bis_skin_checked="1"
+                  >
+              ...
+
+[00:29:00.009] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[00:51:07.039] Server  LOG      ✓ Compiled in 16ms
+[00:51:28.641] Server  LOG      ✓ Compiled in 17ms
+[00:51:42.242] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[00:51:42.248] Server  LOG      ✓ Compiled in 11ms
+[00:51:48.632] Server  LOG      ✓ Compiled in 4ms
+[00:52:23.753] Server  LOG      ✓ Compiled in 25ms
+[00:56:01.346] Server  LOG      ✓ Compiled in 10ms
+[00:56:02.480] Server  LOG      ✓ Compiled in 7ms
+[00:56:31.039] Server  LOG      ✓ Compiled in 10ms
+[00:56:38.065] Server  LOG      ✓ Compiled in 3ms
+[00:58:39.174] Server  LOG      ✓ Compiled in 6ms
+[01:00:55.721] Server  LOG      ✓ Compiled in 15ms
+[01:02:17.066] Server  LOG      ✓ Compiled in 32ms
+[01:02:46.271] Server  LOG      ✓ Compiled in 11ms
+[01:02:56.710] Server  LOG      ✓ Compiled in 18ms
+[01:03:05.542] Server  LOG      ✓ Compiled in 13ms
+[01:03:15.124] Server  LOG      ✓ Compiled in 25ms
+[01:03:25.608] Server  LOG      ✓ Compiled in 8ms
+[01:54:09.659] Server  LOG      ✓ Compiled in 12ms
+[01:56:15.810] Server  LOG      ✓ Compiled in 37ms
+[02:00:33.244] Server  LOG      ✓ Compiled in 37ms
+[02:00:41.568] Server  LOG      ✓ Compiled in 9ms
+[02:01:02.464] Server  LOG      ✓ Compiled in 14ms
+[02:01:03.831] Server  LOG      ✓ Compiled in 48ms
+[02:02:40.670] Server  LOG      ✓ Compiled in 31ms
+[02:02:40.937] Browser ERROR   %o
+
+%s
+
+%s
+ {} The above error occurred in the <Home> component. React will try to recreate this component tree from scratch using the error boundary you provided, PagesDevOverlayErrorBoundary.
+[02:02:59.061] Server  LOG      ✓ Compiled in 19ms
+[02:02:59.946] Browser ERROR   ./components/MusicPlayer.tsx:33:30
+Parsing ecmascript source code failed
+  31 |   useEffect(() => {
+  32 |     if (audioRef.current) {
+> 33 |       audioRef.current.volume
+     |                              ^
+  34 |
+
+Expected '}', got '<eof>'
+
+Import traces:
+  Browser:
+    ./components/MusicPlayer.tsx
+    ./pages/index.tsx
+
+  SSR:
+    ./components/MusicPlayer.tsx
+    ./pages/index.tsx
+[02:03:14.952] Server  LOG      ✓ Compiled in 37ms
+[02:03:47.064] Server  LOG      ✓ Compiled in 18ms
+[02:04:04.612] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:04:05.056] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:04:08.797] Browser WARN    Playback blocked until user interaction
+[02:04:09.800] Browser WARN    Playback blocked until user interaction
+[02:04:10.671] Browser WARN    Playback blocked until user interaction
+[02:04:11.390] Browser WARN    Playback blocked until user interaction
+[02:04:12.942] Browser WARN    Playback blocked until user interaction
+[02:04:13.166] Browser WARN    Playback blocked until user interaction
+[02:04:16.414] Browser WARN    Playback blocked until user interaction
+[02:07:35.297] Server  LOG      ✓ Compiled in 9ms
+[02:09:27.890] Server  LOG      ✓ Compiled in 16ms
+[02:09:28.942] Browser ERROR   %o
+
+%s
+
+%s
+ {} The above error occurred in the <Home> component. React will try to recreate this component tree from scratch using the error boundary you provided, PagesDevOverlayErrorBoundary.
+[02:09:50.060] Server  LOG      ✓ Compiled in 30ms
+[02:10:00.518] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:10:00.910] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:10:04.253] Browser ERROR   Playback blocked: {}
+[02:10:05.454] Browser ERROR   Playback blocked: {}
+[02:10:06.205] Browser ERROR   Playback blocked: {}
+[02:10:09.869] Browser ERROR   Playback blocked: {}
+[02:10:10.142] Browser ERROR   Playback blocked: {}
+[02:10:10.317] Browser ERROR   Playback blocked: {}
+[02:10:10.494] Browser ERROR   Playback blocked: {}
+[02:10:10.654] Browser ERROR   Playback blocked: {}
+[02:10:10.830] Browser ERROR   Playback blocked: {}
+[02:10:17.855] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:13:01.848] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:15:51.424] Server  LOG      ✓ Compiled in 39ms
+[02:16:14.417] Server  LOG      ✓ Compiled in 28ms
+[02:18:49.660] Server  LOG      ✓ Compiled in 21ms
+[02:19:12.038] Server  LOG      ✓ Compiled in 27ms
+[02:22:18.391] Server  LOG      ✓ Compiled in 13ms
+[02:22:53.492] Server  LOG      ✓ Compiled in 21ms
+[02:23:09.150] Server  LOG      ✓ Compiled in 18ms
+[02:23:11.221] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:23:11.611] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:26:59.117] Server  LOG      ✓ Compiled in 28ms
+[02:27:09.786] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:28:26.161] Server  LOG      ✓ Compiled in 11ms
+[02:28:29.462] Browser WARN    User interaction required for audio
+[02:28:30.294] Browser WARN    User interaction required for audio
+[02:28:31.160] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:28:31.534] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:30:31.665] Server  LOG      ✓ Compiled in 20ms
+[02:32:04.619] Server  LOG      ✓ Compiled in 17ms
+[02:33:20.913] Server  LOG      ✓ Compiled in 18ms
+[02:34:53.302] Server  LOG      ✓ Compiled in 14ms
+[02:35:12.627] Server  LOG      ✓ Compiled in 16ms
+[02:37:12.328] Server  LOG      ✓ Compiled in 5ms
+[02:37:24.240] Server  LOG      ✓ Compiled in 9ms
+[02:37:25.422] Server  LOG      ✓ Compiled in 33ms
+[02:39:24.053] Server  LOG      ✓ Compiled in 8ms
+[02:39:35.326] Server  LOG      ✓ Compiled in 60ms
+[02:39:39.168] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:39:39.610] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:39:57.623] Server  LOG      ✓ Compiled in 23ms
+[02:40:02.120] Server  LOG      ✓ Compiled in 8ms
+[02:40:07.300] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:40:07.801] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:44:14.040] Server  LOG      ✓ Compiled in 36ms
+[02:44:21.973] Server  LOG      ✓ Compiled in 26ms
+[02:44:28.508] Server  LOG      ✓ Compiled in 3ms
+[02:44:33.967] Server  LOG      ✓ Compiled in 6ms
+[02:44:36.716] Server  LOG      ✓ Compiled in 13ms
+[02:45:22.813] Server  LOG      ✓ Compiled in 23ms
+[02:45:59.226] Server  LOG      ✓ Compiled in 13ms
+[02:46:06.217] Server  LOG      ✓ Compiled in 8ms
+[02:46:07.615] Server  LOG      ✓ Compiled in 8ms
+[02:46:33.938] Server  LOG      ✓ Compiled in 43ms
+[02:50:10.602] Server  LOG      ✓ Compiled in 6ms
+[02:50:21.720] Server  LOG      ✓ Compiled in 23ms
+[02:56:07.411] Server  LOG      ✓ Compiled in 20ms
+[03:00:04.230] Server  LOG      ✓ Compiled in 14ms
+[03:00:15.590] Server  LOG      ✓ Compiled in 144ms
+[03:00:35.530] Server  LOG      ✓ Compiled in 24ms
+[03:01:57.078] Server  LOG      ✓ Compiled in 77ms
+[03:06:29.078] Server  LOG      ✓ Compiled in 21ms
